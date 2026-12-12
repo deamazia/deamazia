@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou a Andrea de Alexandri 👋
 
-<!--
-**deamazia/deamazia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Analista de Dados Júnior em Florianópolis/SC. Trabalho com Python para transformar planilhas e bases bagunçadas em relatórios, gráficos e decisões.
 
-Here are some ideas to get you started:
+## O que eu faço
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Limpeza, organização e análise de dados com Python (Pandas, NumPy)
+- Visualizações com Matplotlib e Seaborn
+- Modelos de Machine Learning com Scikit-learn
+- Aplicações de dados com Streamlit
+- Em fortalecimento: SQL e Power BI
+
+## Projeto em destaque
+
+**[Projeto de Previsão de Renda](https://github.com/deamazia/Projeto_previsao_de_renda)** — app em Streamlit que estima renda a partir de características socioeconômicas, com modelo de Machine Learning treinado em Python.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/andreadealexandri/) · Florianópolis, Brasil · Disponível para oportunidades júnior e projetos freelance de dados
